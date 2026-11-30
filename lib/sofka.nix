@@ -3,12 +3,12 @@
 # bins: sofka
 { pkgs }:
 let
-  version = "0.40.0";
+  version = "0.41.0";
   targets = {
-    x86_64-linux = { triple = "x86_64-unknown-linux-musl"; sha256 = "e5011e507bf43b038319d20384354820ecc500c5731e5fdbad580e1c73cf3f74"; };
-    aarch64-linux = { triple = "aarch64-unknown-linux-musl"; sha256 = "5b864f9ec30caa177c98065f81e8a77267f1b0c4c4a7936dee257ff472a8f24f"; };
-    x86_64-darwin = { triple = "x86_64-apple-darwin"; sha256 = "278490c283ce0201382203a4604df29a1eb7b7267a9f93b45d7025bf1b0f2bc1"; };
-    aarch64-darwin = { triple = "aarch64-apple-darwin"; sha256 = "8790af1eef323162b17e31dc21a258eb0b7d8a8bf4d3a6d97288f28cfffb6732"; };
+    x86_64-linux = { triple = "x86_64-unknown-linux-musl"; sha256 = "73af6f822a0048fc1d733091bafd0f35b05a4d29008e3f4183af50ec8206ae5f"; };
+    aarch64-linux = { triple = "aarch64-unknown-linux-musl"; sha256 = "f33d3863e8b6422c1b51c703d84f50202c7874bc00d8208b772830ca180f9f94"; };
+    x86_64-darwin = { triple = "x86_64-apple-darwin"; sha256 = "c1d8c600e3048d40cf5398f487f7e15d0c8ab44dd676b1c7cae5aad801e8812c"; };
+    aarch64-darwin = { triple = "aarch64-apple-darwin"; sha256 = "b41c583d29c991695e2eed2cf6a994c5627ba615a42edb81583472efabc57099"; };
   };
   t = targets.${pkgs.stdenv.hostPlatform.system};
 in
